@@ -1,0 +1,8 @@
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# CSV files
+*.csv
+
+# Tableau temporary / backup files
+~*.twbr
